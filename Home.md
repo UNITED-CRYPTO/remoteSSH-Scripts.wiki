@@ -1,1 +1,1 @@
-Welcome to the remoteSSH-Scripts wiki!
+Добро пожаловать в wiki для remoteSSH-Scripts!
